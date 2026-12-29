@@ -1,0 +1,31 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+# Installed dependencies, caches and build outputs
+node_modules/
+dist/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.coverage
+htmlcov/
+.pytest_cache/
+.nltk_data/
+# Private inputs and outputs
+*.pdf
+*.docx
+*.csv
+*.db
+*.sqlite*
+*.zip
+uploads/
+data/
+*.log
+.DS_Store
+Thumbs.db
